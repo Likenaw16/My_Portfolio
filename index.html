@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>My Portfolio — Home</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="icon" href="assets/favicon.png" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">Likenaw Bamlaku</a>
+      <button id="nav-toggle" class="nav-toggle" aria-expanded="false" aria-controls="main-nav">
+        <span class="hamburger"></span>
+      </button>
+      <nav id="main-nav" class="nav">
+        <ul>
+          <li><a href="index.html" class="active">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <h1>Designing thoughtful digital experiences</h1>
+          <p class="lead">I build modern websites and Graphic Designing with performance and accessibility in mind.</p>
+          <p>
+            <a class="btn" href="services.html">See Services</a>
+            <a class="btn btn-ghost" href="contact.html">Get in Touch</a>
+          </p>
+        </div>
+        <div class="hero-image">
+          <img src="images/hero-screenshot.png" alt="Screenshot of work" />
+        </div>
+      </div>
+    </section>
+
+    <section class="features">
+      <div class="container">
+        <h2>What I do</h2>
+        <div class="grid-3">
+          <article class="card">
+            <h3>Web Development</h3>
+            <p>Responsive, accessible, and fast frontend development.</p>
+          </article>
+          <article class="card">
+            <h3>Graphic Design</h3>
+            <p>Social media post design, flyer, poster, youtube tumbnail.</p>
+          </article>
+          <article class="card">
+            <h3>Maintenance</h3>
+            <p>Ongoing support, performance tweaks and content updates.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="projects-preview">
+      <div class="container">
+        <h2>Recent Projects</h2>
+        <div class="grid-3">
+          <div class="thumb">
+            <img src="images/project1.png" alt="Project 1">
+            <h4>Project One</h4>
+          </div>
+          <div class="thumb">
+            <img src="images/project2.png" alt="Project 2">
+            <h4>Project Two</h4>
+          </div>
+          <div class="thumb">
+            <img src="images/project3.png" alt="Project 3">
+            <h4>Project Three</h4>
+          </div>
+        </div>
+        <p class="center"><a class="btn" href="gallery.html">View All</a></p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© <span id="year"></span> Likenaw Bamlaku — Built with HTML, CSS & JS</p>
+      <nav class="footer-links">
+        <a href="index.html">Home</a> · <a href="contact.html">Contact</a>
+      </nav>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

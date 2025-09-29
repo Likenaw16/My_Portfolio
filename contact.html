@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Contact — My Portfolio</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="icon" href="assets/favicon.png" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">Likenaw Bamlaku</a>
+      <button id="nav-toggle-5" class="nav-toggle" aria-expanded="false" aria-controls="main-nav-5">
+        <span class="hamburger"></span>
+      </button>
+      <nav id="main-nav-5" class="nav">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+          <li><a href="contact.html" class="active">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="container contact">
+      <h1>Contact Me</h1>
+      <form id="contact-form" novalidate>
+        <div class="form-row">
+          <label for="name">Name</label>
+          <input id="name" name="name" required minlength="2" />
+        </div>
+        <div class="form-row">
+          <label for="email">Email</label>
+          <input id="email" name="email" type="email" required />
+        </div>
+        <div class="form-row">
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="6" required minlength="10"></textarea>
+        </div>
+        <div class="form-row">
+          <button type="submit" class="btn">Send Message</button>
+        </div>
+        <p id="form-status" class="form-status" aria-live="polite"></p>
+      </form>
+    </section>
+  </main>
+
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <p>© <span id="year-5"></span> Likenaw Bamlaku</p>
+    <div class="social-links">
+      <a href="https://web.facebook.com/likenaw.bamlaku.7" target="_blank" aria-label="Facebook">Facebook</a>
+      <a href="https://x.com/blikenaw" target="_blank" aria-label="Twitter">Twitter</a>
+      <a href="https://www.linkedin.com/in/likenaw-bamlaku-8b6aa8139/" target="_blank" aria-label="LinkedIn">LinkedIn</a>
+      <a href="https://github.com/Likenaw16" target="_blank" aria-label="GitHub">GitHub</a>
+    </div>
+  </div>
+</footer>
+
+
+  <script src="js/main.js"></script>
+</body>
+</html>
